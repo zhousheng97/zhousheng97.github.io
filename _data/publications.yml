@@ -1,5 +1,13 @@
 main:
 
+  - title: "CyclePair-EF: Cardiac Cycle-Aware Prototype Reasoning over Ventricular Volume Changes for Left Ventricular Ejection Fraction Estimation"
+    authors: Yinhao Wu, Chu Chen, <strong>Sheng Zhou</strong>, Haiqing Li, Jian Xu, Hehuan Ma, Junzhou Huang
+    conference_short: arXiv
+    conference: arXiv preprint, 2026.
+    pdf: https://arxiv.org/abs/2612.11489v1
+    code: https://github.com/inhaowu/CyclePair-EF
+    image: ./assets/img/pubs/cyclepair-ef.png
+
   - title: "SafeGuard: A Multi-Agent Perception-Reasoning Framework for Social-Risk AI-Generated Video Detection"
     authors: Wenlin Wu*, <strong>Sheng Zhou*</strong>, Peipei Song, Wenhao Wang, Junbin Xiao†, Xun Yang†
     conference_short: ECCV

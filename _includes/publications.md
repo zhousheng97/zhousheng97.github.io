@@ -1,4 +1,4 @@
-<h2 id="publications" style="margin: 2px 0px -15px;">Publications</h2>
+<h2 id="publications" style="margin: 2px 0px -15px;">Publications and Preprint</h2>
 
 <p style="font-size:0.9rem; margin: 20px 0 0;">* Equal contribution; # Core contributor; † Corresponding author</p>
 
