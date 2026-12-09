@@ -1,7 +1,7 @@
 main:
 
   - title: "CyclePair-EF: Cardiac Cycle-Aware Prototype Reasoning over Ventricular Volume Changes for Left Ventricular Ejection Fraction Estimation"
-    authors: Yinhao Wu, Chu Chen, <strong>Sheng Zhou</strong>, Haiqing Li, Jian Xu, Hehuan Ma, Junzhou Huang
+    authors: Yinhao Wu, Chu Chen, <strong>Sheng Zhou†</strong>, Haiqing Li, Jian Xu, Hehuan Ma, Junzhou Huang†
     conference_short: arXiv
     conference: arXiv preprint, 2026.
     pdf: https://arxiv.org/abs/2612.11489v1
