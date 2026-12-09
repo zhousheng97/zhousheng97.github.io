@@ -96,8 +96,8 @@ header position { color: var(--accent); font-weight: 600; }
 .badge-conf { background-color: #0b5d6b !important; }
 .badge-journal { background-color: #e07a2e !important; }
 .badge-arxiv {
-  background-color: #e5d5ff !important;
-  color: #472377 !important;
+  background-color: #472377 !important;
+  color: #fff !important;
 }
 .publications ol.bibliography li .links a.btn {
   font-family: 'Inter', sans-serif; font-size: 11px !important; font-weight: 500;
