@@ -93,8 +93,9 @@ header position { color: var(--accent); font-weight: 600; }
 .publications ol.bibliography li .teaser { box-shadow: 0 4px 14px rgba(0, 0, 0, .14); border-radius: 10px; }
 .publications ol.bibliography li .title a { color: var(--ink); font-family: 'Source Serif 4', serif; }
 .publications ol.bibliography li .title a:hover { color: var(--accent); }
-.badge-conf { background-color: #0b5d6b !important; }
-.badge-journal { background-color: #e07a2e !important; }
+.badge-conf { background-color: #24533d !important; }
+.badge-journal { background-color: #a61e2d !important; }
+.badge-arxiv { background-color: #475b74 !important; }
 .publications ol.bibliography li .links a.btn {
   font-family: 'Inter', sans-serif; font-size: 11px !important; font-weight: 500;
   color: var(--accent) !important; border: 1px solid var(--btn-border) !important; border-radius: 999px;
