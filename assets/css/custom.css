@@ -120,3 +120,10 @@ header position { color: var(--accent); font-weight: 600; }
 ul.service-list { margin: 0 0 28px; }
 ul.service-list li { margin-bottom: 6px; line-height: 1.6; }
 ul.service-list li strong { color: var(--ink); }
+
+/* Desktop layout: let the page grow up to 1200px instead of the theme's fixed 960px */
+@media screen and (min-width: 961px) {
+  .wrapper, .site-nav-inner { width: min(1200px, calc(100% - 48px)); max-width: none; }
+  .site-nav-inner { padding-left: 0; padding-right: 0; }
+  section { width: calc(100% - 290px); }
+}
