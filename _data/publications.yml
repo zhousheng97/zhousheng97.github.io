@@ -4,7 +4,6 @@ main:
     authors: <strong>Sheng Zhou</strong>, Lihua Que, Xiangpeng Zou, Junbin Xiao, Yusen Zhou, Yujiang Li, Jianping Zhou, Ghaleb A. Al-Mekhlafi, Walid Yasser Alkarmo, Xun Yang, Ahmed Abdelsalam†, Raed A. Azhar†, Meng Wang, Yanda Meng†
     conference_short: Preprint
     conference: Preprint, 2026.
-    page: https://zhousheng97.github.io/SurgProcBench/
     image: ./assets/img/pubs/surgprocbench.png
 
   - title: "CyclePair-EF: Cardiac Cycle-Aware Prototype Reasoning over Ventricular Volume Changes for Left Ventricular Ejection Fraction Estimation"
