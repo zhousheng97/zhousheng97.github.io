@@ -90,10 +90,10 @@ header position { color: var(--accent); font-weight: 600; }
 .publications ol.bibliography li .pub-row:hover {
   background: var(--panel); box-shadow: 0 8px 24px var(--shadow); transform: translateY(-2px);
 }
-/* Teasers: wider column, whole figure at its own aspect ratio (no cropping) */
+/* Teasers: wider column, all the same size, cropped slightly to fit */
 .publications ol.bibliography li .abbr { flex: 0 0 40%; box-sizing: border-box; height: auto; }
 .publications ol.bibliography li .teaser {
-  display: block; width: 100%; height: auto; margin: 5px 0;
+  display: block; width: 100%; height: auto; aspect-ratio: 2.2; object-fit: cover; margin: 5px 0;
   box-shadow: 0 4px 14px rgba(0, 0, 0, .14); border-radius: 10px;
 }
 .publications ol.bibliography li .abbr abbr { top: 0; left: 10px; }
