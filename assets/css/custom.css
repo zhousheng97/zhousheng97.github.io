@@ -116,7 +116,7 @@ header position { color: var(--accent); font-weight: 600; }
   background: var(--accent); color: #fff !important; border-color: var(--accent) !important;
 }
 
-.collaboration-invite { color: var(--invite-red); }
+strong.collaboration-invite { color: var(--invite-red, #bf2026); }
 
 /* Recruiting sentence in the Research paragraph: marker-style highlight */
 .recruit-highlight {
