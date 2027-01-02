@@ -11,9 +11,7 @@ layout: homepage
 
 ## Research
 
-My research focuses on developing AI systems that can understand complex visual environments and effectively bridge vision and language. My research interests include **Video Understanding, Visual Question Answering, and Visual Grounding**.
-
-My current research spans **Video Understanding, Agentic AI, and Embodied AI**. My goal is to build intelligent systems that can perceive, reason, and act in dynamic environments to support human decision-making. <span class="recruit-highlight"><strong>I am actively seeking Research Interns and Visiting Students with backgrounds in Computer Vision, NLP, or Multimodal Learning.</strong></span>
+My research focuses on **Video Understanding, Agentic AI, and Embodied AI**. I am particularly interested in developing **general-purpose AI methods** and exploring their applications in **healthcare**. My long-term goal is to develop intelligent systems that can perceive, reason, and act in complex real-world environments, enabling effective human–AI collaboration. If you share these interests, I’d love to connect and exchange ideas. <span class="recruit-highlight"><strong>I am actively seeking Research Interns and Visiting Students with backgrounds in Computer Vision, NLP, or Multimodal Learning.</strong></span>
 
 ## News
 
