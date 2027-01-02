@@ -12,8 +12,8 @@
   <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
     {% if link.image %} 
     <img src="{{ link.image }}" class="teaser img-fluid z-depth-1" style="width=100;height=40%">
-    {% if link.conference_short %} 
-    <abbr class="badge {% if link.conference_short == 'arXiv' %}badge-arxiv{% elsif link.conference_short == 'TMM' or link.conference_short == 'TOMM' or link.conference_short == 'TIP' %}badge-journal{% else %}badge-conf{% endif %}">{{ link.conference_short }}</abbr>
+    {% if link.conference_short and link.conference_short != 'arXiv' %}
+    <abbr class="badge {% if link.conference_short == 'TMM' or link.conference_short == 'TOMM' or link.conference_short == 'TIP' %}badge-journal{% else %}badge-conf{% endif %}">{{ link.conference_short }}</abbr>
     {% endif %}
     {% endif %}
   </div>
