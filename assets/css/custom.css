@@ -9,7 +9,6 @@
   --text: #4a525e;
   --panel: #f6f9f9;          /* news box / publication hover */
   --btn-border: #c9dfe2;
-  --invite-red: #bf2026;
   --pin-text: #9a4a12;
   --pin-bg: #fff4ea;
   --highlight: #ffe9d6;     /* marker under the recruiting sentence */
@@ -27,7 +26,6 @@
     --text: #c9ccd4;
     --panel: #272938;
     --btn-border: #355a60;
-    --invite-red: #ff8585;
     --pin-text: #f3b07c;
     --pin-bg: rgba(240, 153, 90, 0.12);
     --highlight: rgba(240, 153, 90, 0.18);
@@ -115,8 +113,6 @@ header position { color: var(--accent); font-weight: 600; }
 .publications ol.bibliography li .links a.btn:hover {
   background: var(--accent); color: #fff !important; border-color: var(--accent) !important;
 }
-
-strong.collaboration-invite { color: var(--invite-red, #bf2026); }
 
 /* Recruiting sentence in the Research paragraph: marker-style highlight */
 .recruit-highlight {

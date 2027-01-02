@@ -11,7 +11,7 @@ layout: homepage
 
 ## Research
 
-My research focuses on **Video Understanding, Agentic AI, and Embodied AI**, encompassing both **general-purpose AI** and **AI for healthcare**. My long-term goal is to develop intelligent systems that can perceive, reason, and act in complex real-world environments to enable effective human–AI collaboration. Recently, I have been working more closely with clinicians to advance the <strong class="collaboration-invite">clinical translation of AI research</strong>. I welcome discussions and collaborations with clinicians interested in AI and AI researchers interested in healthcare. <span class="recruit-highlight"><strong>I am actively seeking Research Interns and Visiting Students with backgrounds in Computer Science or Biomedical Engineering (strong foundation in AI required).</strong></span>
+My research focuses on **Video Understanding, Agentic AI, and Embodied AI**, encompassing both **general-purpose AI** and **AI for healthcare**. My long-term goal is to develop intelligent systems that can perceive, reason, and act in complex real-world environments to enable effective human–AI collaboration. Recently, I have been working more closely with clinicians to advance the **clinical translation of AI research**. I welcome discussions and collaborations with clinicians interested in AI and AI researchers interested in healthcare. <span class="recruit-highlight"><strong>I am actively seeking Research Interns and Visiting Students with backgrounds in Computer Science or Biomedical Engineering (strong foundation in AI required).</strong></span>
 
 ## News
 
