@@ -114,6 +114,15 @@ header position { color: var(--accent); font-weight: 600; }
   background: var(--accent); color: #fff !important; border-color: var(--accent) !important;
 }
 
+strong.clinical-highlight {
+  color: var(--accent);
+  font-weight: 700;
+  background: linear-gradient(transparent 55%, rgba(48, 192, 179, 0.22) 55%);
+  padding: 0 2px;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
 /* Recruiting sentence in the Research paragraph: marker-style highlight */
 .recruit-highlight {
   color: var(--pin-text);
